@@ -1,5 +1,6 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
+import ThemeToggle from '../ui/ThemeToggle.jsx'
 
 export default function Navbar() {
   return (
@@ -15,40 +16,44 @@ export default function Navbar() {
           <h2 className="text-xl font-semibold tracking-wide">MockMate AI</h2>
         </div>
 
-        <div className="flex items-center gap-6 sm:gap-8 text-gray-300">
-          <NavLink
-            to="/register"
-            className={({ isActive }) =>
-              'text-sm sm:text-base transition ' +
-              (isActive
-                ? 'text-white drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]'
-                : 'text-gray-300 hover:text-white hover:drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]')
-            }
-          >
-            Sign Up
-          </NavLink>
-          <NavLink
-            to="/login"
-            className={({ isActive }) =>
-              'text-sm sm:text-base transition ' +
-              (isActive
-                ? 'text-white drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]'
-                : 'text-gray-300 hover:text-white hover:drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]')
-            }
-          >
-            Login
-          </NavLink>
-          <NavLink
-            to="/result"
-            className={({ isActive }) =>
-              'text-sm sm:text-base transition ' +
-              (isActive
-                ? 'text-white drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]'
-                : 'text-gray-300 hover:text-white hover:drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]')
-            }
-          >
-            Results
-          </NavLink>
+        <div className="flex items-center gap-4 sm:gap-6">
+          <div className="hidden sm:flex items-center gap-6 text-gray-300">
+            <NavLink
+              to="/register"
+              className={({ isActive }) =>
+                'text-sm sm:text-base transition ' +
+                (isActive
+                  ? 'text-white drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]'
+                  : 'text-gray-300 hover:text-white hover:drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]')
+              }
+            >
+              Sign Up
+            </NavLink>
+            <NavLink
+              to="/login"
+              className={({ isActive }) =>
+                'text-sm sm:text-base transition ' +
+                (isActive
+                  ? 'text-white drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]'
+                  : 'text-gray-300 hover:text-white hover:drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]')
+              }
+            >
+              Login
+            </NavLink>
+            <NavLink
+              to="/result"
+              className={({ isActive }) =>
+                'text-sm sm:text-base transition ' +
+                (isActive
+                  ? 'text-white drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]'
+                  : 'text-gray-300 hover:text-white hover:drop-shadow-[0_0_14px_rgba(99,102,241,0.35)]')
+              }
+            >
+              Results
+            </NavLink>
+          </div>
+
+          <ThemeToggle />
         </div>
       </div>
     </nav>

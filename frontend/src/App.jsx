@@ -10,7 +10,7 @@ import ResultPage from './pages/ResultPage.jsx'
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-black text-white antialiased">
+    <div className="min-h-screen bg-black text-white antialiased dark:bg-black dark:text-white">
       <Navbar />
       <Routes>
         <Route path="/" element={<LandingPage />} />
