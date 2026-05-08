@@ -1,9 +1,8 @@
 # TODO
 
-- [ ] Inspect backend `/save-result` payload shape and update `ResultPage.jsx` to read dynamic scores.
-- [ ] Update `frontend/src/pages/ResultPage.jsx`: remove hardcoded `scorePct`, `clarity`, `confidence`.
-- [ ] Update `ResultPage.jsx`: parse `/api/result` response correctly (backend returns `{ result: userResult }`).
-- [ ] Add loading + error handling when fields are missing; use optional chaining + fallbacks.
-- [ ] Render `note`/`feedback`/`suggestions` safely.
-- [ ] Verify build/lint with frontend tests (if available).
+- [x] Inspect repo configs and folder structure (frontend/backend)
+- [x] Read existing `vercel.json`, `frontend/package.json`, `frontend/vite.config.js`, React Router files
+- [x] Identify root cause of Vercel `NOT_FOUND` (wrong Vercel static root/build output for monorepo)
+- [x] Update root `vercel.json` to point to `frontend` build + `dist` output and add SPA rewrite
+- [ ] (Optional) Add Vercel deployment checks/logs to confirm `frontend/dist/index.html` exists in build artifacts
 
