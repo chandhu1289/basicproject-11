@@ -6,6 +6,7 @@ const interviewRoutes = require("./routes/interviewRoutes");
 
 const app = express();
 
+app.set("views", require("path").join(__dirname, "views"));
 app.set("view engine", "ejs");
 
 app.use(express.urlencoded({ extended: true }));
